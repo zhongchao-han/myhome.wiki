@@ -1,3 +1,13 @@
+## Mermaid 语法的柱状图示例
+
+```mermaid
+barChart
+ title 2023年水果销量
+
+ section 季度销售
+ Apples : 100
+ Bananas : 150
+ Cherries : 120
 <h1>HTML 嵌入的柱状图示例</h1>
 
 <p>这是一个包含嵌入 HTML 代码的 Markdown 文档。</p>
