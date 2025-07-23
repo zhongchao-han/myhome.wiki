@@ -1,3 +1,44 @@
+<h1>HTML 嵌入的柱状图示例</h1>
+
+<p>这是一个包含嵌入 HTML 代码的 Markdown 文档。</p>
+
+<div style="width:300px;height:200px;">
+ <canvas id="myBarChart"></canvas>
+</div>
+
+<script>
+ const ctx = document.getElementById('myBarChart').getContext('2d');
+ const myChart = new Chart(ctx, {
+     type: 'bar',
+     data: {
+         labels: ['A', 'B', 'C'],
+         datasets: [{
+             label: '数据',
+             data: [10, 25, 15],
+             backgroundColor: [
+                 'rgba(255, 99, 132, 0.8)',
+                 'rgba(54, 162, 235, 0.8)',
+                 'rgba(255, 206, 86, 0.8)'
+             ],
+             borderColor: [
+                 'rgba(255, 99, 132, 1)',
+                 'rgba(54, 162, 235, 1)',
+                 'rgba(255, 206, 86, 1)'
+             ],
+             borderWidth: 1
+         }]
+     },
+     options: {
+         scales: {
+             y: {
+                 beginAtZero: true
+             }
+         }
+     }
+ });
+</script>
+
+<p>上面的 HTML 代码创建了一个 Canvas 元素，并使用 Chart.js 库（需要提前引入）绘制了一个简单的柱状图。</p>
 这是一个Markdown文件中嵌入的HTML表格示例：
 
 <table>
